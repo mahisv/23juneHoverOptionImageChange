@@ -1,0 +1,76 @@
+.shera-menu {
+  display: flex;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+  background: #fff;
+}
+
+.menu-image {
+  width: 400px;
+  flex-shrink: 0;
+}
+
+.menu-image img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+.menu-categories {
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 12px 0;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  transition: .2s;
+}
+
+.menu-item:hover,
+.menu-item.active {
+  color: #d81f26;
+}
+
+.menu-content {
+  min-width: 280px;
+}
+
+.submenu {
+  display: none;
+  flex-direction: column;
+}
+
+.submenu.active {
+  display: flex;
+}
+
+.submenu a {
+  text-decoration: none;
+  color: #222;
+  padding: 8px 0;
+  font-weight: 600;
+}
+
+.submenu a:hover {
+  color: #d81f26;
+}
+
+@media (max-width: 768px) {
+  .shera-menu {
+    flex-direction: column;
+  }
+
+  .menu-image {
+    width: 100%;
+  }
+}
